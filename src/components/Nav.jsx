@@ -48,6 +48,12 @@ export default function Nav() {
               {item.label}
             </a>
           ))}
+          <a
+            href="/resume.html"
+            className="font-mono text-[10.5px] uppercase tracking-[0.22em] text-accent hover:text-bone-50 transition-colors"
+          >
+            Resume
+          </a>
         </nav>
 
         <a

@@ -121,10 +121,19 @@ export default function Contact() {
           <div className="md:col-span-3 flex md:justify-end items-end">
             <div className="text-right">
               <div className="label mb-2">Elsewhere</div>
-              <div className="flex md:justify-end gap-3 text-bone-50 text-sm">
+              <div className="flex md:justify-end gap-3 text-bone-50 text-sm flex-wrap items-center">
                 <a href="#" className="hover:text-accent transition-colors">Are.na</a>
                 <span className="text-white/30">/</span>
                 <a href="#" className="hover:text-accent transition-colors">Read.cv</a>
+                <span className="text-white/30">/</span>
+                <a
+                  href="https://github.com/19053276763/git-"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-400 to-yellow-400 hover:from-purple-300 hover:via-pink-300 hover:to-yellow-300 transition-all duration-300"
+                >
+                  ★ GitHub
+                </a>
                 <span className="text-white/30">/</span>
                 <a href="#" className="hover:text-accent transition-colors">IG</a>
               </div>
